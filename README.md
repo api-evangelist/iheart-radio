@@ -64,30 +64,105 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-iHeartRadio is a digital radio platform operated by iHeartMedia that provides access to over 800 live broadcast and digital-only radio stations from more than 150 U.S. cities, podcasts, artist-based custom stations, and curated music content. The platform was originally built by Clear Channel Radio and has grown to become one of the largest digital radio services in the United States with availability across 200+ device platforms.
+iHeartRadio is a digital radio platform operated by iHeartMedia that provides access to over 800 live broadcast and digital-only radio stations from more than 150 U.S. cities, podcasts, artist-based custom stations, and curated music content. The platform offers REST APIs enabling programmatic access to live station streams, catalog search across stations, podcasts, artists and tracks, and podcast episode retrieval with direct audio stream URLs.
 
-## APIs
+**Areas:** Radio · Podcasts · Music · Streaming · Audio · Live Radio · Digital Media
 
-The iHeartRadio platform exposes REST APIs accessible at `api.iheart.com` covering:
+## iHeartRadio on APIs.io
 
-- **Catalog Search API** (`/api/v1/catalog/searchAll`) - Search across all content types including live stations, digital-only stations, podcasts, artists, tracks, and playlists
-- **Live Stations API** (`/api/v2/content/liveStations/{station_id}`) - Retrieve station metadata and stream URLs in multiple formats (HLS, Shoutcast, RTMP, StreamTheWorld, PLS)
-- **Podcasts API** (`/api/v3/podcast/categories/{podcast_id}/episodes`) - Search podcasts and retrieve episode listings with direct audio stream URLs
+Everything profiled for iHeartRadio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/iheart-radio/](https://apis.io/providers/iheart-radio/)** — or go straight to one of the APIs or properties below.
 
-The public catalog endpoints are accessible without API key authentication. The formal developer program launched in 2012 is no longer actively maintained as a self-serve program; commercial integrations are handled through iHeartMedia partnership channels.
+### APIs (3)
 
-## Plans
+- [iHeartRadio Catalog API](https://apis.io/apis/iheart-radio/iheartradio-catalog-api/) — The iHeartRadio Catalog API provides search and discovery capabilities across the iHeartRadio content catalog, including live broadcast radio stations,…
+- [iHeartRadio Live Stations API](https://apis.io/apis/iheart-radio/iheartradio-live-stations-api/) — The iHeartRadio Live Stations API provides access to live broadcast radio station information including station metadata, market information, genre…
+- [iHeartRadio Podcasts API](https://apis.io/apis/iheart-radio/iheartradio-podcasts-api/) — The iHeartRadio Podcasts API enables search and discovery of podcasts available on the iHeartRadio platform, along with retrieval of individual podcast…
 
-- **Free** - $0/month, ad-supported, live radio, podcasts, artist stations, limited skips
-- **iHeartRadio Plus** - $5.99/month, unlimited skips, instant replay, on-demand songs
-- **iHeartRadio All Access** - $12.99/month, full on-demand library, offline downloads
+### Published properties
 
-## Links
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Iheart Radio Domain Security](https://apis.io/security/iheart-radio/iheart-radio-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Plans](https://apis.io/plans/iheart-radio/plans/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Rate Limits](https://apis.io/rate-limits/iheart-radio/rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Finops](https://apis.io/finops/iheart-radio/finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.iheart.com)
-- [Help Center](https://help.iheart.com)
-- [Terms of Use](https://www.iheart.com/content/terms-of-use/)
-- [GitHub](https://github.com/iheartradio)
-- [Tech Blog](https://tech.iheart.com)
 - [Pricing](https://help.iheart.com/hc/en-us/articles/20310091985549-iHeart-Plans)
-- [Press Release - Developer Program Launch](https://www.iheartmedia.com/press/clear-channel-radio-launches-developer-program-iheartradio)
+- [Terms of service](https://www.iheart.com/content/terms-of-use/)
+
+## API Evangelist rating
+
+**Kin Score 19.8** — emerging · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.4 |
+| Contract quality | 24.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 5.3 |
+| Developer ergonomics | 4.8 |
+| Access clarity | 28.9 |
+
+**Agent readiness 15.5** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 9.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/iheart-radio/](https://apis.io/providers/iheart-radio/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for iHeartRadio: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/iheart-radio/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
