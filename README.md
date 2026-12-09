@@ -86,7 +86,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Iheart Radio Domain Security](https://apis.io/security/iheart-radio/iheart-radio-domain-security/)
+- [iHeartRadio Domain Security](https://apis.io/security/iheart-radio/iheart-radio-domain-security/)
 
 #### Plans and pricing (1)
 
@@ -112,22 +112,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.iheart.com)
 - [Pricing](https://help.iheart.com/hc/en-us/articles/20310091985549-iHeart-Plans)
+- [Support](https://www.iheart.com/help)
+- [Blog](https://blog.iheart.com)
 - [Terms of service](https://www.iheart.com/content/terms-of-use/)
+- [Privacy policy](https://www.iheart.com/privacy/)
 
 ## API Evangelist rating
 
-**Kin Score 19.8** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 21.0** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 24.0 |
+| Contract quality | 28.6 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 4.8 |
-| Access clarity | 28.9 |
+| Access clarity | 34.0 |
 
-**Agent readiness 15.5** — agent-aware
+**Agent readiness 15.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -150,8 +153,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 3.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/iheart-radio/](https://apis.io/providers/iheart-radio/).
 
